@@ -1,1 +1,49 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Moushin Clothes - Luxury Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Moushin Clothes</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Collection</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Luxury & Premium Fashion</h2>
+    <p>Elegant designs, premium fabrics and timeless style.</p>
+    <button onclick="shop()">Shop Now</button>
+</section>
+
+<section class="cards">
+    <div class="card">
+        <h3>Premium Suits</h3>
+        <p>Luxury outfits with perfect finishing.</p>
+    </div>
+
+    <div class="card">
+        <h3>Modern Collection</h3>
+        <p>Stylish clothes for every occasion.</p>
+    </div>
+
+    <div class="card">
+        <h3>Exclusive Wear</h3>
+        <p>Fashion that defines your personality.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Moushin Clothes | Luxury Fashion Brand</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
