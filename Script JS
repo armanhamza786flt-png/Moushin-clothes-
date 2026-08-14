@@ -1,1 +1,4 @@
 
+function shop(){
+    alert("Welcome to Moushin Clothes Luxury Collection!");
+}
